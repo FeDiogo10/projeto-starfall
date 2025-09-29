@@ -1,0 +1,300 @@
+.topo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #4b0082;   
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  z-index: 1000;
+}
+
+
+.logo img {
+  height: 45px;
+}
+
+
+.menu-superior {
+  flex: 1; 
+}
+
+.menu-superior ul {
+  list-style: none;
+  display: flex;
+  justify-content: center; 
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-superior a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.menu-superior a:hover {
+  color: #ff4081; 
+}
+
+
+.social {
+  display: flex;
+  gap: 15px;
+  margin-right: 40px; 
+
+}
+
+
+.social img {
+  width: auto;
+  height: 46px;
+  filter: invert(1); 
+  transition: transform 0.2s;
+}
+
+.social img[alt="YouTube"] {
+  height: 53px; 
+}
+
+.social img:hover {
+  transform: scale(1.2);
+}
+
+body {
+  padding-top: 80px;
+}
+
+
+.titulo {
+  display: flex;
+  justify-content: center;  
+  align-items: center;     
+}
+
+.titulo img {
+  max-width: 100%;
+  height: auto;
+}
+
+.inicio, .inicio2, .inicio3, .inicioplayer, .iniciomundo{
+  text-align: center;
+  margin: 50px 0
+}
+
+.menu, .menu2, .menu3, .menuplayer, .menumundo {
+  display: flex;       
+  flex-direction: row; 
+  gap: 20px;          
+  justify-content: center; 
+  align-items: center; 
+  text-align: center;
+}
+.mund
+.menu, .menu2, .menu3, .menuplayer, .menumundo{
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+
+.imagem1, .texto1, .imagem2, .texto2, .imagem3, .texto3{
+  width: 50%;
+  padding: 100px; 
+  box-sizing: border-box;      
+}
+
+
+
+.imagemmundo img{
+  width: 100%;               
+}
+
+.trailer {
+  margin: 100px 0;       
+  padding: 100px;
+  text-align: center;   
+  color: rgb(255, 255, 255);         
+}
+
+.download {
+  display: flex;              
+  justify-content: center;    
+  align-items: center;        
+  gap: 20px;                  
+  padding: 50px 0;            
+}
+
+.download img {
+  width: 30%;   
+  height: auto;
+ 
+}
+
+
+.plataformas{
+   display: flex;       
+  flex-direction: row; 
+  gap: 20px;          
+  justify-content: center; 
+  align-items: flex-start; 
+  text-align: center;
+}
+
+.steam, .itchy {
+  width: 50%;
+  padding: 10px; 
+  box-sizing: border-box; 
+}
+
+body {
+  min-height: 100vh; 
+  margin: 0;
+  background-image: url("../images/Group\ 25.png");
+  background-repeat: no-repeat;    
+  background-position: center;    
+  background-size: cover;          
+  background-attachment: fixed;    
+
+  color: #fff; 
+}
+
+.imagemplayer, .textoplayer {
+  width: 50%;
+  padding: 100px; 
+  box-sizing: border-box;      
+}
+
+.imagemmundo, .textomundo {
+  width: 50%;
+  padding: 100px; 
+  box-sizing: border-box;      
+}
+
+
+.container {
+  margin: 20px;        
+  padding: 20px;       
+  box-sizing: border-box;  
+}
+
+
+.time {
+  background-color: #4b0082;   
+  padding: 60px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.time h2 {
+  margin-bottom: 40px;
+  font-size: 1.8rem;
+}
+
+.membros {
+  display: flex;
+  flex-wrap: wrap;           
+  justify-content: center;
+  gap: 40px;
+}
+
+.membro {
+  max-width: 250px;
+}
+
+.membro img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;       
+  background: #ccc;          
+  margin-bottom: 15px;
+}
+
+.membro h3 {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.membro p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+@font-face {
+  font-family: 'Pixel Times';
+  src: url('../fonts/PixelTimes.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Pixel Times', sans-serif;
+}
+
+.menu-superior a {
+  font-family: 'PixelTimes', sans-serif;
+}
+
+.carrossel {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.carousel-wrapper {
+  position: relative; 
+  width: 80%;
+  margin: 20px auto;
+}
+
+.carousel-container {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-slide {
+  display: none;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel-slide img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.prev, .next {
+  position: absolute; 
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10; 
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+p {
+  color: #fff; /* branco ou qualquer cor que quiser */
+  text-decoration: none; /* remove o sublinhado */
+}
+
+p:hover {
+  color: #ff4081; /* cor quando passar o mouse */
+  text-decoration: underline; /* opcional: sublinhado só no hover */
+}
